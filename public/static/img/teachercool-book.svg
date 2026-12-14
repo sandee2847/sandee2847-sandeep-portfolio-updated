@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470">
+  <title>TeacherCool project illustration: an open book and a rising sun</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#293a51"/><stop offset="1" stop-color="#141f35"/></linearGradient>
+    <linearGradient id="page" x2="1" y2="1"><stop stop-color="#fff3cd"/><stop offset="1" stop-color="#c5b7a2"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" fill="none" stroke="#8c9cae" opacity=".14"/></pattern>
+  </defs>
+  <rect width="760" height="470" fill="url(#sky)"/><rect width="760" height="470" fill="url(#grid)"/>
+  <g transform="translate(431 194) rotate(-8)">
+    <g fill="none" stroke="#e0b48d" opacity=".45"><circle r="126"/><circle r="116"/><path d="M-165 0h330M0-145v280" stroke-dasharray="3 7"/></g>
+    <circle cy="-27" r="63" fill="#edab77"/>
+    <path d="M-169-15q84-25 168 39 85-65 170-39v99q-85-7-170 40-84-50-168-40Z" fill="#65829c" stroke="#15263a" stroke-width="5"/>
+    <path d="M-154-28q80-18 153 48 81-65 154-48v94q-77 0-154 53-73-54-153-53Z" fill="url(#page)" stroke="#384759" stroke-width="3"/>
+    <g fill="none" stroke="#998779" stroke-width="2"><path d="M-1 20v98"/><path d="M-136-7q59-6 114 34m-114-15q59-3 114 34m-114-15q59 0 114 34M19 29q59-40 114-36M19 48q59-38 114-36M19 67q59-36 114-36"/></g>
+  </g>
+</svg>

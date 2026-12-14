@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="title">
+  <title id="title">24Tripzs illustrated route card from Delhi to Mumbai</title>
+  <defs>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#ddf3e5" opacity=".12"/></pattern>
+    <pattern id="bars" width="12" height="35" patternUnits="userSpaceOnUse"><path d="M1 0v35m4-35v35m5-35v35" stroke="#28493e" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="720" height="320" fill="#355a51"/><rect width="720" height="320" fill="url(#grid)"/>
+  <g transform="translate(60 62) rotate(-4 300 105)">
+    <rect x="4" y="5" width="600" height="204" rx="8" fill="#1d382e" opacity=".5"/>
+    <rect width="600" height="204" rx="8" fill="#efe9d8"/>
+    <path d="M0 8a8 8 0 0 1 8-8h584a8 8 0 0 1 8 8v28H0Z" fill="#e69a63"/>
+    <path d="M464 39v158" stroke="#89988b" stroke-dasharray="4 5"/>
+    <g fill="#203d35" font-family="Arial, sans-serif">
+      <text x="20" y="24" font-size="16" font-weight="700">24Tripzs</text>
+      <text x="20" y="72" font-size="10" letter-spacing="2">DEPARTURE</text><text x="309" y="72" font-size="10" letter-spacing="2">ARRIVAL</text>
+      <text x="16" y="137" font-size="65" font-weight="700">DEL</text><text x="304" y="137" font-size="65" font-weight="700">BOM</text>
+      <text x="22" y="169" font-size="14">New Delhi</text><text x="309" y="169" font-size="14">Mumbai</text>
+      <text x="483" y="72" font-size="10" letter-spacing="2">FLIGHT</text><text x="481" y="110" font-size="27" font-weight="700">01 / IN</text>
+    </g>
+    <path d="M156 108h116" stroke="#87948a" stroke-dasharray="3 4"/>
+    <path d="m223 101-9-17-5 1 4 17-11 1-4-5h-3l3 9-3 9h3l5-6 10-1-4 17 5 1 9-18 10-1c4-1 4-5-1-6Z" fill="#355a51"/>
+    <rect x="483" y="137" width="95" height="35" fill="url(#bars)"/>
+  </g>
+</svg>

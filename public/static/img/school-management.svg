@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>School Management System project illustration</title>
+  <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#a1c8b7" opacity=".17"/></pattern></defs>
+  <rect width="720" height="320" fill="#263e3c"/><rect width="720" height="320" fill="url(#grid)"/>
+  <g stroke="#c7ddca" stroke-width="3" stroke-linejoin="round" fill="#314e49">
+    <path d="M165 246v-89h390v89Zm117 0V139l78-54 78 54v107Z"/>
+    <path d="m268 145 92-66 92 66M146 246h428M360 79V41l48 7-48 12" fill="none" stroke="#edb584"/>
+    <circle cx="360" cy="145" r="16"/><path d="M360 134v11l8 5m-33 96v-54h50v54M360 192v54" fill="none"/>
+    <path d="M186 180h22v26h-22Zm43 0h22v26h-22Zm240 0h22v26h-22Zm43 0h22v26h-22Z"/>
+  </g>
+  <path d="M146 266h428m-428-5v10m428-10v10" fill="none" stroke="#93b9a7" stroke-dasharray="4 3"/>
+</svg>
