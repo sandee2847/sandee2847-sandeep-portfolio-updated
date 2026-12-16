@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import Icon from "./Icon";
 
 const links = [
-  ["services", "Services"], ["blog", "Work"], ["about", "Approach"], ["testimonial", "Experience"],
+  ["services", "Services"], ["blog", "Work"], ["about", "Approach"], ["experience", "Experience"], ["feedback", "Feedback"],
 ];
 
 export function Brand({ onClick }) {

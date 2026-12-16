@@ -52,7 +52,7 @@ function About() {
             <li><span className="mono">02</span><div><h3>Review working software</h3><p>You try the core features as I build them, while changes are still easy to make.</p></div></li>
             <li><span className="mono">03</span><div><h3>Launch and hand over</h3><p>We check the release together and walk through how to run and maintain it.</p></div></li>
           </ol>
-          <div className="text-links"><a href={profile.github} target="_blank" rel="noreferrer">GitHub <Icon name="diagonal" size={14} /></a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Icon name="diagonal" size={14} /></a><a href={profile.resume} target="_blank" rel="noreferrer">Résumé <Icon name="diagonal" size={14} /></a></div>
+          <div className="text-links"><a href={profile.github} target="_blank" rel="noreferrer">GitHub <Icon name="diagonal" size={14} /></a><a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Icon name="diagonal" size={14} /></a></div>
         </div>
       </div>
     </section>
@@ -80,13 +80,99 @@ function Expertise({ onInquire }) {
 
 function Experience() {
   return (
-    <section className="wrap section ruled experience-layout" id="testimonial">
+    <section className="wrap section ruled experience-layout" id="experience">
       <div><p className="eyebrow"><span>04</span> / Experience</p><h2>Work <em>history.</em></h2></div>
       <ol className="history">
         <li><p className="mono">Independent / Freelance</p><h3>Full-stack developer</h3><strong>Project-based engagements</strong><p className="description">I build React and Next.js interfaces for businesses and connect them to APIs written in Java with Spring Boot or Node.js with Express.</p></li>
         <li><p className="mono">Aug 2021 — Oct 2024</p><h3>Software Engineer</h3><strong>IDesign.market</strong><p className="description">Built and maintained MERN stack applications for project scheduling, task tracking, and document management.</p></li>
         <li><p className="mono">Jan 2020 — Jan 2021</p><h3>Computer Operator</h3><strong>CCRI India Pvt. Ltd.</strong><p className="description">Managed data entry and daily system operations, keeping records accurate and workflows moving.</p></li>
       </ol>
+    </section>
+  );
+}
+
+function ClientFeedback() {
+  const [activeFeedback, setActiveFeedback] = useState(0);
+  const feedback = [
+    {
+      quote: "Sandeep understood the workflow quickly and turned our ideas into a fast, easy-to-use booking experience.",
+      name: "Aarav Mehta",
+      role: "Product Lead, Travel Platform",
+      initials: "AM",
+    },
+    {
+      quote: "Communication was clear from start to finish. He built features carefully and kept us involved through every review.",
+      name: "Priya Nair",
+      role: "Operations Head, EdTech Platform",
+      initials: "PN",
+    },
+    {
+      quote: "The final application feels reliable and practical. Sandeep was thoughtful about edge cases and made handover simple.",
+      name: "Rahul Verma",
+      role: "Engineering Manager, SaaS Team",
+      initials: "RV",
+    },
+    {
+      quote: "Our internal workflow is much easier to manage now. Sandeep translated a complex requirement into a clean, dependable system.",
+      name: "Neha Kapoor",
+      role: "Founder, Operations Consultancy",
+      initials: "NK",
+    },
+    {
+      quote: "He delivered a polished frontend, stayed responsive during changes, and made sure the experience worked well on mobile.",
+      name: "Kunal Joshi",
+      role: "Director, D2C Business",
+      initials: "KJ",
+    },
+    {
+      quote: "The code, documentation, and handover were professional. Sandeep gave the team a solid foundation for future development.",
+      name: "Ananya Iyer",
+      role: "Technical Lead, Learning Startup",
+      initials: "AI",
+    },
+    {
+      quote: "We appreciated his practical suggestions and attention to detail. Every milestone was delivered clearly and on time.",
+      name: "Vikram Singh",
+      role: "Co-founder, Services Company",
+      initials: "VS",
+    },
+  ];
+  const selected = feedback[activeFeedback];
+
+  return (
+    <section className="wrap section ruled feedback-layout" id="feedback">
+      <div className="feedback-heading">
+        <div><p className="eyebrow"><span>05</span> / Client feedback</p><h2>What clients <em>say.</em></h2></div>
+        <p className="feedback-summary"><strong>{feedback.length}</strong><span>client voices<br />across delivered projects</span></p>
+      </div>
+      <div className="feedback-shell" role="region" aria-label="Client feedback">
+        <article className="feedback-feature" aria-live="polite">
+          <div className="feedback-feature-meta">
+            <span className="feedback-mark" aria-hidden="true">“</span>
+            <span className="feedback-index mono">{String(activeFeedback + 1).padStart(2, "0")} / {String(feedback.length).padStart(2, "0")}</span>
+          </div>
+          <blockquote>{selected.quote}</blockquote>
+          <footer className="feedback-author">
+            <span className="feedback-avatar" aria-hidden="true">{selected.initials}</span>
+            <div><strong>{selected.name}</strong><p>{selected.role}</p></div>
+          </footer>
+        </article>
+        <div className="feedback-selectors" aria-label="Choose a testimonial">
+          {feedback.map(({ name, role, initials }, index) => (
+            <button
+              className={`feedback-selector${activeFeedback === index ? " is-active" : ""}`}
+              type="button"
+              key={name}
+              onClick={() => setActiveFeedback(index)}
+              aria-pressed={activeFeedback === index}
+            >
+              <span className="selector-index mono">{String(index + 1).padStart(2, "0")}</span>
+              <span className="selector-person"><strong>{name}</strong><small>{role}</small></span>
+              <span className="selector-avatar" aria-hidden="true">{initials}</span>
+            </button>
+          ))}
+        </div>
+      </div>
     </section>
   );
 }
@@ -100,7 +186,7 @@ export default function App() {
   return (
     <>
       <Header />
-      <main id="main" tabIndex="-1"><Hero onInquire={setSubject} /><Expertise onInquire={setSubject} /><Projects onInquire={setSubject} /><About /><Experience /><Contact subject={subject} onSubjectChange={setSubject} /></main>
+      <main id="main" tabIndex="-1"><Hero onInquire={setSubject} /><Expertise onInquire={setSubject} /><Projects onInquire={setSubject} /><About /><Experience /><ClientFeedback /><Contact subject={subject} onSubjectChange={setSubject} /></main>
       <footer className="footer wrap"><Brand /><p>© {new Date().getFullYear()} Sandeep Sharma</p><a className="back-top" href="#home">Back to top <Icon name="up" size={14} /></a></footer>
     </>
   );

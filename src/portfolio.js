@@ -1,5 +1,4 @@
 export const profile = {
-  resume: "https://docs.google.com/document/d/1VLmQLH_RhjnJsbdv4W96-48Bt_AKKiLU6_X0_0EG_bI/edit?usp=sharing",
   github: "https://github.com/sandee2847",
   linkedin: "https://www.linkedin.com/in/sandeepsharma2847/",
   email: "fugiganiyar14@gmail.com",
